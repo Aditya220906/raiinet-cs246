@@ -1,0 +1,5 @@
+ability 4 E
+move a down
+board
+quit
+
